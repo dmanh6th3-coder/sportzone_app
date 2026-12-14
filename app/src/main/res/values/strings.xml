@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">SportZone</string>
+    <string name="title_login">Chào mừng đến với\nSportZone</string>
+    <string name="label_email">Email</string>
+    <string name="label_password">Mật khẩu</string>
+    <string name="btn_login">Đăng nhập</string>
+    <string name="btn_google_login">Tiếp tục với Google</string>
+    <string name="hint_email">Nhập email của bạn</string>
+    <string name="hint_password">Nhập mật khẩu</string>
+    <string name="msg_forgot_password">Quên mật khẩu?</string>
+    <string name="msg_no_account">Chưa có tài khoản? Đăng ký ngay</string>
+    <string name="label_or">Hoặc</string>
+    <string name="title_register">Đăng ký</string>
+    <string name="label_confirm_password">Xác nhận mật khẩu</string>
+    <string name="btn_register">Đăng ký</string>
+    <string name="msg_have_account">Đã có tài khoản? Đăng nhập ngay</string>
+    <string name="edit_delivery_address_title">Cập nhật địa chỉ giao hàng</string>
+    <string name="edit_delivery_address_subtitle">Nhập địa chỉ hoặc chạm bản đồ để định vị</string>
+    <string name="delivery_address">Địa chỉ giao hàng</string>
+    <string name="use_current_location">Lấy vị trí hiện tại của tôi</string>
+    <string name="tap_map_to_choose_location">Chạm bản đồ để chọn vị trí chính xác</string>
+    <string name="save_address">Lưu địa chỉ</string>
+    <string name="cancel">Hủy</string>
+    <string name="account_settings_title">Thiết lập tài khoản</string>
+    <string name="account_settings_subtitle">Cập nhật thông tin cá nhân của bạn</string>
+    <string name="full_name">Họ và tên</string>
+    <string name="phone_number">Số điện thoại</string>
+    <string name="date_of_birth">Ngày sinh</string>
+    <string name="save_changes">Lưu thay đổi</string>
+    <string name="checkout_shipping_voucher">[Ship] - %1$s</string>
+    <string name="checkout_order_voucher">[Đơn] - %1$s</string>
+    <string name="checkout_choose_voucher">Chọn hoặc nhập mã &gt;</string>
+    <string name="checkout_default_user">Người dùng</string>
+    <string name="checkout_address_not_updated">Chưa cập nhật địa chỉ</string>
+    <string name="checkout_address_required">Vui lòng nhập địa chỉ</string>
+    <string name="checkout_location_permission_denied">Bạn chưa cấp quyền vị trí. Vẫn có thể nhập địa chỉ thủ công.</string>
+</resources>

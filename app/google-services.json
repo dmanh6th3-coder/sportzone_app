@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "689646442494",
+    "project_id": "sportzone0603",
+    "storage_bucket": "sportzone0603.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:689646442494:android:35a560bdc3bb3dc69d12af",
+        "android_client_info": {
+          "package_name": "com.devpro.sportzone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAu3Y6VvfczCm2sxFaLyNVugaD00QXWG00"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
